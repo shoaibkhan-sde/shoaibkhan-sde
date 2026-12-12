@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg" />
-  <img alt="shoaibkhan-sde's GitHub profile" src="assets/dark_mode.svg" />
-</picture>
+<img alt="shoaibkhan-sde's GitHub profile" src="assets/dark_mode.svg" />
 
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Shoaib%20Khan&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Code.%20Build.%20Learn.%20Repeat.&descAlignY=58&descAlign=50" width="100%"/>

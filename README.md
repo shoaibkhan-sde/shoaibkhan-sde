@@ -221,7 +221,12 @@ const shoaib = {
     </td>
   </tr>
   <tr align="center">
-    <td width="33%"></td>
+    <td align="center" width="33%">
+      <a href="assets/gssoc/gssoc-2026-certificate.jpg">
+        <img src="assets/gssoc/gssoc-2026-certificate.jpg" width="100%" alt="GSSoC 2026 certificate of participation awarded to Shoaib Khan" />
+      </a><br/>
+      <sub><b>Certificate of Participation</b> | Click to view full size</sub>
+    </td>
     <td align="center" width="33%">
       <img src="assets/gssoc/gssoc-badge-discord_verified.png" width="100" alt="Discord Verified" /><br/>
       <sub><b>Discord Verified</b></sub>

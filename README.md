@@ -173,6 +173,68 @@ const shoaib = {
 </p>
 
 
+<h2 align="center">GirlScript Summer of Code (GSSoC) 2026</h2>
+
+<p align="center">A few highlights from my GSSoC journey ✨</p>
+
+<table align="center" width="100%">
+  <tr align="center">
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-on_a_roll.png" width="100" alt="Rare Merged" /><br/>
+      <sub><b>Rare Merged</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-getting_started.png" width="100" alt="5 PR Merge" /><br/>
+      <sub><b>5 PR Merge</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-point_scorer.png" width="100" alt="Point Scorer" /><br/>
+      <sub><b>Point Scorer</b></sub>
+    </td>
+  </tr>
+  <tr align="center">
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-power_contributor.png" width="100" alt="Power Contributor" /><br/>
+      <sub><b>Power Contributor</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-bounty_hunter.png" width="100" alt="Bounty Hunter" /><br/>
+      <sub><b>Bounty Hunter</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-rising_star.png" width="100" alt="Rising Star" /><br/>
+      <sub><b>Rising Star</b></sub>
+    </td>
+  </tr>
+  <tr align="center">
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-building_momentum.png" width="100" alt="Building Momentum" /><br/>
+      <sub><b>Building Momentum</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-role_contributor.png" width="100" alt="Contributor" /><br/>
+      <sub><b>Contributor</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-first_steps.png" width="100" alt="First Step" /><br/>
+      <sub><b>First Step</b></sub>
+    </td>
+  </tr>
+  <tr align="center">
+    <td width="33%"></td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-discord_verified.png" width="100" alt="Discord Verified" /><br/>
+      <sub><b>Discord Verified</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/gssoc/gssoc-badge-profile_complete.png" width="100" alt="Profile Complete" /><br/>
+      <sub><b>Profile Complete</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <h2>
   <img src="assets/focus.apng.png"" height="34" align="absmiddle" /> Current Focus
 </h2>

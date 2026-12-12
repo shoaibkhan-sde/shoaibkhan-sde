@@ -24,6 +24,8 @@ jobs:
 
       - name: Update GitHub statistics
         run: node scripts/update-github-stats.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit updated SVGs
         run: |

@@ -92,19 +92,41 @@ async function getStats() {
 async function updateSvg(path, stats) {
   let svg = await readFile(path, "utf8");
 
-  const replacements = {
-    "__FOLLOWERS__": stats.followers,
-    "__REPOS__": stats.repos,
-    "__STARS__": stats.stars,
-    "__UPTIME__": stats.uptime,
-  };
+  const replacements = [
+    ["__UPTIME__", ". Uptime:", stats.uptime],
+    ["__REPOS__", ". Repos:", stats.repos],
+    ["__STARS__", ". Stars:", stats.stars],
+    ["__FOLLOWERS__", ". Followers:", stats.followers],
+  ];
 
-  for (const [placeholder, value] of Object.entries(replacements)) {
-    if (!svg.includes(placeholder)) {
-      throw new Error(`${placeholder} not found in ${path}`);
+  for (const [placeholder, label, value] of replacements) {
+    if (svg.includes(placeholder)) {
+      svg = svg.replaceAll(placeholder, String(value));
+      continue;
     }
 
-    svg = svg.replaceAll(placeholder, String(value));
+    const labelIndex = svg.indexOf(label);
+    const labelEnd = svg.indexOf("</tspan>", labelIndex);
+    const fillerEnd = svg.indexOf("</tspan>", labelEnd + 8);
+    const valueTagStart = svg.indexOf("<tspan", fillerEnd + 8);
+    const valueStart = svg.indexOf(">", valueTagStart) + 1;
+    const valueEnd = svg.indexOf("</tspan>", valueStart);
+
+    if (
+      labelIndex === -1 ||
+      labelEnd === -1 ||
+      fillerEnd === -1 ||
+      valueTagStart === -1 ||
+      valueStart === 0 ||
+      valueEnd === -1
+    ) {
+      throw new Error(`${placeholder} or ${label} value not found in ${path}`);
+    }
+
+    const currentValue = svg.slice(valueStart, valueEnd);
+    const whitespace = currentValue.match(/^(\s*)(.*?)(\s*)$/);
+    const updatedValue = `${whitespace[1]}${value}${whitespace[3]}`;
+    svg = `${svg.slice(0, valueStart)}${updatedValue}${svg.slice(valueEnd)}`;
   }
 
   await writeFile(path, svg);
@@ -117,7 +139,6 @@ async function main() {
   console.log("Latest GitHub statistics:", stats);
 
   await updateSvg("assets/dark_mode.svg", stats);
-  await updateSvg("assets/light_mode.svg", stats);
 }
 
 main().catch((error) => {

@@ -38,25 +38,43 @@
 
 ```typescript
 const shoaib = {
-    pronouns: "He" | "Him",
+    pronouns: "He/Him",
     location: "India 🇮🇳",
-    education: "B.E. in Computer Science and Engineering (3rd Year)",
-    college: "Padmashri Dr. V.B. Kolte College of Engineering",
-    expectedGraduation: 2028,
-    role: "SDE Aspirant | CSE Engineering Student",
-    currentFocus: ["Data Structures & Algorithms", "Full-Stack (MERN)", "System Design Basics"],
 
-    languages: ["C++", "Java", "Python", "JavaScript"],
+    education: {
+        degree: "B.E. in Computer Science and Engineering",
+        year: "3rd Year",
+        college: "Padmashri Dr. V.B. Kolte College of Engineering",
+        graduation: 2028
+    },
+
+    role: "CSE Student | Full-Stack Developer",
+
+    currentFocus: [
+        "Data Structures & Algorithms",
+        "Problem Solving",
+        "Core CS Fundamentals",
+        "Open Source Contributions"
+    ],
+
+    languages: [
+        "C++",
+        "TypeScript",
+        "JavaScript",
+        "Python"
+    ],
+
     technologies: {
-        frontEnd: ["React", "Next.js", "HTML", "CSS", "Markdown"],
-        backEnd: ["Node.js", "Express.js"],
+        frontend: ["React", "Next.js", "HTML", "CSS"],
+        backend: ["Node.js", "Express.js"],
         databases: ["MongoDB"],
         tools: ["Git", "GitHub"]
     },
-    currentlyLearning: ["core CS subjects","System Design Fundamentals"],
-    lookingForHelp: ["Mastering Git for large-scale projects", "SDE Internship Interview Prep"],
-    askMeAbout: ["DSA", "MERN Stack", "Competitive Programming"],
-    reachMe: "shoaib.cse.engineer@gmail.com"
+
+    currentlyLearning: [
+        "System Design",        
+        "Open Source Development"
+    ],    
 };
 ```
 

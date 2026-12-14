@@ -1,4 +1,4 @@
-<img alt="shoaibkhan-sde's GitHub profile" src="assets/dark_mode.svg" />
+ <img alt="shoaibkhan-sde's GitHub profile" src="assets/dark_mode.svg" />
 
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Shoaib%20Khan&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Code.%20Build.%20Learn.%20Repeat.&descAlignY=58&descAlign=50" width="100%"/>
@@ -134,11 +134,11 @@ const shoaib = {
   <tr>
     <td width="50%" valign="top" align="center">
       <h3 align="center"><img src="assets/frontend.apng" height="48" /><br/>Frontend</h3>      
-      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,markdown&theme=dark&perline=4" />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark&perline=4" />
     </td>
     <td width="50%" valign="top" align="center">
       <h3 align="center"><img src="assets/icon_loop_100x100.gif" height="48" /><br/>Languages</h3>
-      <img src="https://skillicons.dev/icons?i=cpp,java,python,js&theme=dark&perline=4" />
+      <img src="https://skillicons.dev/icons?i=cpp,ts,js,python&theme=dark&perline=4" />
     </td>
   </tr>
   <tr>

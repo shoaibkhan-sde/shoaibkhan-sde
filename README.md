@@ -1,30 +1,20 @@
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Shoaib%20Khan&fontSize=80&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Code.%20Build.%20Learn.%20Repeat.&descAlignY=58&descAlign=50" width="100%"/>
+<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
 
-<!-- Typing Animation -->
-<div align="center">
+<p>
+  Welcome to my page! </br>
+  I'm Shoaib, Fullstack developer from
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Solving+one+Problem+at+a+Time+%F0%9F%9A%80;Building+Projects+that+Matter+%F0%9F%92%BB;Future+SDE+in+the+Making+%E2%9C%A8"
-    alt="Typing animation"
-    style="display: block; margin: 0 auto;"
+    src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg"
+    alt="India Flag"
+    width="20"
+    style="vertical-align: middle;"
   />
-</div>
+  <b>India</b>.
+</p>
 
-<br/>
-
-<!-- Quick Badges -->
-<div align="center">
-  &nbsp;
-  <a href="https://github.com/shoaibkhan-sde?tab=followers">
-    <img src="https://img.shields.io/github/followers/shoaibkhan-sde?logo=github&amp;style=for-the-badge&amp;color=00ff41&amp;labelColor=000000&amp;label=Followers" alt="Followers" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/shoaibkhan-sde?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github-star-counter.workers.dev/user/shoaibkhan-sde&amp;query=$.stars&amp;label=Stars&amp;style=for-the-badge&amp;color=00D9FF&amp;labelColor=000000" alt="Stars" />
-  </a>
-</div>
-
-<br/>
+<!-- <p align="center">
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="450" alt="coding gif" />
+</p> -->
 
 <h2>
   <img src="assets/about.apng.png" height="36" align="absmiddle" /> About Me
@@ -33,7 +23,7 @@
 ```typescript
 const shoaib = {
     pronouns: "He/Him",
-    location: "India 🇮🇳",
+    location: "Maharashtra, India",
 
     education: {
         degree: "B.E. in Computer Science and Engineering",
@@ -126,7 +116,7 @@ const shoaib = {
 </h2>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="250" alt="coding gif" />
+  <img src="assets/header_2.png" width="100%" alt="Technologies and tools I work with" />
 </p>
 
 <table align="center" width="100%">

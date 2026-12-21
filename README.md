@@ -71,28 +71,29 @@ const shoaib = {
     ],    
 };
 ```
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00ff41&height=4" width="100%"/>
 
 <div align="center">
-
-<!-- Title -->
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=CODE+%7C+COMMIT+%7C+CONQUER" alt="Title" />
-
-<br/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/shoaibkhan-sde/shoaibkhan-sde/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/shoaibkhan-sde/shoaibkhan-sde/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pacman contribution graph"
+      src="https://raw.githubusercontent.com/shoaibkhan-sde/shoaibkhan-sde/output/pacman-contribution-graph.svg"
+      width="100%"
+    />
+  </picture>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=00ff41&height=4" width="100%"/>
 
-<br/>
-
-<!-- Snake Animation -->
-<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" width="100%">
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00ff41&height=4" width="100%"/>
-
-<br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00ff41?style=for-the-badge&labelColor=000000" />
 <img src="https://img.shields.io/badge/MODE-GRINDING%20DSA-00d9ff?style=for-the-badge&labelColor=000000" />
@@ -156,20 +157,29 @@ const shoaib = {
   <img src="assets/stats_transparent.gif" height="38" align="absmiddle" /> GitHub Stats
 </h2>
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shoaibkhan-sde&theme=github_dark"
     alt="GitHub stats"
   />
-</p>
+</p> -->
+
+<div align="center">
+  <img
+    src="./profile-3d-contrib/profile-green-animate.svg"
+    alt="3D GitHub Contribution Graph"
+    width="100%"
+  />
+</div>
+
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00ff41&height=4" width="100%"/>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=shoaibkhan-sde&theme=transparent&hide_border=true"
-    alt="GitHub streak"
-  />
+  <img src="https://streak-stats.demolab.com?user=shoaibkhan-sde&theme=nightowl" alt="GitHub Streak" />
 </p>
 
+<br/>
 
 <h2 align="center">GirlScript Summer of Code (GSSoC) 2026</h2>
 

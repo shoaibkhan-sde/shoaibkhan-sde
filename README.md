@@ -310,8 +310,8 @@ Long Term:
 [![](https://visitcount.itsvg.in/api?id=shoaibkhan-sde&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=120&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontColor=fff&animation=fadeIn" />
   <div align="center">
     <img src="assets/Animated Octocat Coding Loop.gif" height="150" align="absmiddle" />
   </div>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=120&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontColor=fff&animation=fadeIn" />
 </div>
